@@ -12,5 +12,6 @@ The list includes:
 ***
 For a list of commands, you can type `!help`
 
-**Dont know what to do next?**
-Try looking at these pages:
+**Dont know what to do next?** Try looking at these pages!
+
+* [Category: Teleportation (Basic)](https://github.com/ROTGithub/bootlegrot-docs/wiki/Category:-Teleportation)
